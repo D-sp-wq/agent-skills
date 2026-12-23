@@ -3,6 +3,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-19-blue.svg)](#技能目录)
 
+**GitHub**: https://github.com/D-sp-wq/agent-skills · **Gitee**: https://gitee.com/dao-an/agent-skills
+
 **19 个面向 AI 编程智能体的主技能**：13 个合并能力域 + 6 个独立技能。每个能力域只有一个入口，统一工作流 + 完整 `references/` 原文，兼容 **TRAE、Codex、DeepSeek Harness、码道（CodeArts）、WorkBuddy、Claude Code** 以及任何支持 `SKILL.md` 的 Agent Skills 运行时。
 
 > 19 main skills for AI coding agents — 13 consolidated capability domains + 6 standalone skills. One entry point per domain, with full upstream references preserved. Works with any agent that supports the `SKILL.md` format.
